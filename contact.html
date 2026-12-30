@@ -962,7 +962,7 @@
             showToast('Starting download of Sharan_Resume.pdf');
             setTimeout(() => {
                 const link = document.createElement('a');
-                link.href = 'Resume/Sharan_Resume.pdf';
+                link.href = `Resume/Sharan_Resume.pdf?v=${Date.now()}`;
                 link.download = 'Sharan_Resume.pdf';
                 document.body.appendChild(link);
                 link.click();
