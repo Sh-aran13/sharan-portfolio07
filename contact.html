@@ -959,11 +959,11 @@
 
         // --- Resume Download ---
         document.getElementById('downloadCvButton').addEventListener('click', () => {
-            showToast('Starting download of Sharan Resume.pdf');
+            showToast('Starting download of Sharan_Resume.pdf');
             setTimeout(() => {
                 const link = document.createElement('a');
-                link.href = 'Resume/Sharan Resume.pdf';
-                link.download = 'Sharan Resume.pdf';
+                link.href = 'Resume/Sharan_Resume.pdf';
+                link.download = 'Sharan_Resume.pdf';
                 document.body.appendChild(link);
                 link.click();
                 document.body.removeChild(link);
